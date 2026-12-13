@@ -1,4 +1,4 @@
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Inter&weight=800&size=44&duration=2900&pause=900&color=3B82F6&center=true&vCenter=true&width=900&lines=Hemanth+Kumar+Reddy+Bogathi;Data+Scientist;AI+%2F+ML+Engineer;Agentic+AI+%26+Databricks)
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Inter&weight=800&size=44&duration=2900&pause=900&color=3B82F6&center=true&vCenter=true&width=900&lines=Hemanth+Kumar+Reddy+Bogathi;Data+Engineer;AI+%2F+ML+Engineer;Agentic+AI+%26+Databricks)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hemanth-kumar-reddy-bogathi-70314821b/">LinkedIn</a> •
@@ -7,7 +7,9 @@
   <a href="https://github.com/HEMANTHREDDYDS?tab=repositories">Projects</a>
 </p>
 
-👋 Hi there! I'm a **Data Scientist & AI/ML Engineer** who builds end-to-end data and AI systems — from raw data and Lakehouse pipelines to trained models, APIs and business dashboards.
+👋 Hi there! I'm a **Data Engineer & AI/ML Engineer** with **5+ years** of industry experience and an **MSc in Data Science** from the UK. At **Cognizant** (client: ICICI ERGO General Insurance) I built Azure lakehouse platforms for policy, claims and payment data, and before that at **Honeywell** I learned the foundations of SQL, data modelling and reconciliation. Today I build end-to-end data and AI systems — from metadata-driven pipelines to trained models, AI agents and business dashboards.
+
+🎓 **3× Microsoft Certified:** Fabric Data Engineer · Azure Databricks Data Engineer · Azure Fundamentals
 
 🔍 I specialize in:
 
@@ -38,6 +40,14 @@
 ![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-FF3621?style=flat&logo=databricks&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
+### ☁️ Azure Cloud & Services
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![ADLS Gen2](https://img.shields.io/badge/ADLS_Gen2-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![Azure Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat&logo=microsoft&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+
 ### 🚀 Apps & APIs
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
@@ -66,13 +76,14 @@
 | 🤖 [Agentic Enterprise Assistant](https://github.com/HEMANTHREDDYDS/agentic-enterprise-assistant) | AI assistant that answers business questions from company data and policy docs, writes a checked report with charts, and exports only after human approval — fully local. | Python · Ollama · Multi-agent · RAG · MLflow |
 | 💬 [Databricks Sentiment Intelligence](https://github.com/HEMANTHREDDYDS/databricks-sentiment-intelligence) | End-to-end NLP sentiment platform: Medallion pipeline → model training → MLflow registry → model serving → REST API → dashboard. | Databricks · PySpark · Delta Lake · MLflow · FastAPI · Streamlit |
 | 📉 [Customer Churn Prediction](https://github.com/HEMANTHREDDYDS/Customer_churn) | Predicts telecom churn on 7,043 customers and estimates monthly revenue at risk, with batch inference into a Gold layer and SQL dashboard. | Databricks · Unity Catalog · scikit-learn · MLflow |
+| 🐚 [Abalone Ring Prediction](https://github.com/HEMANTHREDDYDS/Ablone-Ring-pridiction) | Predicts abalone age from physical measurements; LightGBM + scaling + PCA reaches MSE 0.03. | Python · LightGBM · scikit-learn |
+| 🩺 [Diabetes Prediction](https://github.com/HEMANTHREDDYDS/Diabetes) | Classifies diabetes risk from patient health measurements. | Python · scikit-learn |
 | ⛽ [Fuel Futures Analysis](https://github.com/HEMANTHREDDYDS/Fuel-future-analysis) | Six-page Power BI suite on oil, gas and fuel futures (2000–2023): trends, volatility and fuel-type comparison. | Power BI · DAX |
 | 🏦 [Bank Loan Analysis](https://github.com/HEMANTHREDDYDS/Bank-Loan-Analysis-) | Loan-portfolio KPIs: applications, funded amounts and good vs. bad loan performance. | SQL · Power BI |
 | 🏠 [Airbnb NYC Market Analysis](https://github.com/HEMANTHREDDYDS/AirBNB-Analysis) | Pricing, host behaviour, ratings and instant bookability across NYC. | Power BI · DAX · Power Query |
 | 🛒 [Amazon Sales](https://github.com/HEMANTHREDDYDS/Amazon-Sales) | Amazon product sales and Prime performance with YTD/QTD revenue KPIs and review trends. | Power BI |
 | 📈 [Sales Performance Report](https://github.com/HEMANTHREDDYDS/Sales-Performance-Report) | Actual sales vs. monthly targets across categories, regions and segments. | Power BI · DAX |
 | 🎬 [Netflix Movies & Shows](https://github.com/HEMANTHREDDYDS/PowerBi_Movies-shows) | EDA on 5,440+ Netflix titles: trends, IMDB ratings, certifications and runtimes. | Excel · Power BI |
-| 🐚 [Abalone Ring Prediction](https://github.com/HEMANTHREDDYDS/Ablone-Ring-pridiction) | Predicts abalone age from physical measurements; LightGBM + scaling + PCA reaches MSE 0.03. | Python · LightGBM · scikit-learn |
 
 ---
 
