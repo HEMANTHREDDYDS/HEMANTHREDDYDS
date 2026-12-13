@@ -1,6 +1,7 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com/?font=Inter&weight=800&size=44&duration=2900&pause=900&color=3B82F6&center=true&vCenter=true&width=900&lines=Hemanth+Kumar+Reddy+Bogathi;Data+Scientist;AI+%2F+ML+Engineer;Agentic+AI+%26+Databricks)
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/hemanth-kumar-reddy-bogathi-70314821b/">LinkedIn</a> •
   <a href="https://portfoliohkr.vercel.app">Portfolio</a> •
   <a href="https://github.com/HEMANTHREDDYDS">GitHub</a> •
   <a href="https://github.com/HEMANTHREDDYDS?tab=repositories">Projects</a>
