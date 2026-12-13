@@ -7,10 +7,6 @@
   <a href="https://github.com/HEMANTHREDDYDS?tab=repositories">Projects</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HEMANTHREDDYDS&color=3B82F6&style=flat" alt="Profile views" />
-</p>
-
 👋 Hi there! I'm a **Data Scientist & AI/ML Engineer** who builds end-to-end data and AI systems — from raw data and Lakehouse pipelines to trained models, APIs and business dashboards.
 
 🔍 I specialize in:
@@ -77,19 +73,6 @@
 | 📈 [Sales Performance Report](https://github.com/HEMANTHREDDYDS/Sales-Performance-Report) | Actual sales vs. monthly targets across categories, regions and segments. | Power BI · DAX |
 | 🎬 [Netflix Movies & Shows](https://github.com/HEMANTHREDDYDS/PowerBi_Movies-shows) | EDA on 5,440+ Netflix titles: trends, IMDB ratings, certifications and runtimes. | Excel · Power BI |
 | 🐚 [Abalone Ring Prediction](https://github.com/HEMANTHREDDYDS/Ablone-Ring-pridiction) | Predicts abalone age from physical measurements; LightGBM + scaling + PCA reaches MSE 0.03. | Python · LightGBM · scikit-learn |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HEMANTHREDDYDS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HEMANTHREDDYDS&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HEMANTHREDDYDS&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 ---
 
